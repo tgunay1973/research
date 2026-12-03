@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Four Types of Knowledge | Tarık Günay</title>
+
+<style>
+:root {
+    --navy: #172e45;
+    --paper: #faf9f5;
+    --gold: #a38b58;
+    --muted: #647181;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--navy);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.8;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.brand {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 65px 24px;
+}
+
+.hero {
+    text-align: center;
+    padding-bottom: 35px;
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+h1 {
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.gold-line {
+    width: 65px;
+    height: 2px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 30px 0;
+}
+
+.quadrant {
+    color: white;
+    padding: 35px;
+    min-height: 250px;
+}
+
+.subject { background: #244563; }
+.method { background: #326b80; }
+.social { background: #52667c; }
+.action { background: #326c60; }
+
+.number {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    opacity: 0.75;
+}
+
+.keyword {
+    font-size: 20px;
+    font-style: italic;
+}
+
+.quadrant hr {
+    border: 0;
+    border-top: 1px solid rgba(255,255,255,0.35);
+}
+
+.caption {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+section {
+    padding: 35px 0;
+    border-bottom: 1px solid #dedbd2;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 16px;
+    border: 1px solid #dedbd2;
+    vertical-align: top;
+}
+
+th {
+    background: var(--navy);
+    color: white;
+    font-weight: normal;
+}
+
+.question {
+    background: #eeece4;
+    border-left: 3px solid var(--gold);
+    padding: 30px;
+    font-size: 24px;
+    font-style: italic;
+}
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .matrix {
+        grid-template-columns: 1fr;
+    }
+
+    .quadrant {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    main {
+        padding-top: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">TARIK GÜNAY | RESEARCH</div>
+    <a href="index.html">Return to Home</a>
+</header>
+
+<main>
+
+<div class="hero">
+
+    <div class="eyebrow">
+        Theoretical Foundations · 1997–2027
+    </div>
+
+    <h1>Four Types of Knowledge</h1>
+
+    <p>
+        <em>A conceptual classification revisited in the
+        age of artificial intelligence</em>
+    </p>
+
+    <div class="gold-line"></div>
+
+    <p>drs. Tarık Günay · 1997</p>
+
+</div>
+
+<section>
+
+    <h2>The Original Classification</h2>
+
+    <p>
+        In 1997, the academic thesis
+        <em>Kennismanagement bij Innovatieprojecten</em>,
+        completed at Erasmus University Rotterdam,
+        distinguished four types of knowledge:
+        subject knowledge, methodological knowledge,
+        social knowledge and action knowledge.
+    </p>
+
+    <p>
+        This classification provides a starting point
+        for renewed research into human, organisational
+        and artificial knowledge.
+    </p>
+
+    <div class="matrix">
+
+        <article class="quadrant subject">
+            <div class="number">01</div>
+            <h3>Subject Knowledge</h3>
+            <div>Subjectkennis</div>
+            <hr>
+            <div class="keyword">Knowing what</div>
+            <p>
+                Knowledge of subjects, concepts,
+                facts and domains of expertise.
+            </p>
+        </article>
+
+        <article class="quadrant method">
+            <div class="number">02</div>
+            <h3>Methodological Knowledge</h3>
+            <div>Methodekennis</div>
+            <hr>
+            <div class="keyword">Knowing how</div>
+            <p>
+                Knowledge of methods, techniques,
+                procedures and ways of working.
+            </p>
+        </article>
+
+        <article class="quadrant social">
+            <div class="number">03</div>
+            <h3>Social Knowledge</h3>
+            <div>Sociale kennis</div>
+            <hr>
+            <div class="keyword">Knowing who</div>
+            <p>
+                Knowledge of people, relationships
+                and social interactions.
+            </p>
+        </article>
+
+        <article class="quadrant action">
+            <div class="number">04</div>
+            <h3>Action Knowledge</h3>
+            <div>Handelingskennis</div>
+            <hr>
+            <div class="keyword">Knowing how to act</div>
+            <p>
+                Knowledge of how to act
+                in concrete situations.
+            </p>
+        </article>
+
+    </div>
+
+    <p class="caption">
+        Conceptual visualisation based on Günay (1997).
+        English terminology and descriptions are
+        provisional interpretations.
+    </p>
+
+</section>
+
+<section>
+
+    <div class="eyebrow">Research Extension · 2027</div>
+
+    <h2>Human and Artificial Knowledge</h2>
+
+    <p>
+        The emergence of artificial intelligence
+        invites us to reconsider these four types
+        of knowledge and investigate their relevance
+        beyond human knowledge.
+    </p>
+
+    <div class="table-container">
+    <table>
+
+        <thead>
+            <tr>
+                <th>Knowledge Type</th>
+                <th>Human Knowledge</th>
+                <th>Potential AI Capabilities</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Subject Knowledge</td>
+                <td>Domain expertise and conceptual understanding</td>
+                <td>Facts, concepts and ontologies</td>
+            </tr>
+
+            <tr>
+                <td>Methodological Knowledge</td>
+                <td>Methods, techniques and skills</td>
+                <td>Algorithms, procedures and workflows</td>
+            </tr>
+
+            <tr>
+                <td>Social Knowledge</td>
+                <td>Relationships and social interaction</td>
+                <td>Social context and interaction models</td>
+            </tr>
+
+            <tr>
+                <td>Action Knowledge</td>
+                <td>Experience and situational action</td>
+                <td>AI agents and goal-directed actions</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+    </div>
+
+    <p class="caption">
+        Exploratory comparison. Functional similarities
+        do not establish equivalence between human
+        knowledge and artificial intelligence.
+    </p>
+
+</section>
+
+<section>
+
+    <h2>Research Question</h2>
+
+    <div class="question">
+        To what extent can artificial intelligence
+        acquire, understand and apply all four
+        types of knowledge?
+    </div>
+
+</section>
+
+<section>
+
+    <div class="eyebrow">Philosophical Proposition I</div>
+
+    <div class="question">
+        The ability to reproduce knowledge is not
+        necessarily equivalent to the ability
+        to understand it.
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Original Academic Reference</h2>
+
+    <p>
+        Günay, T. (1997).
+        <em>Kennismanagement bij Innovatieprojecten.</em>
+        Erasmus University Rotterdam.
+    </p>
+
+    <p>
+        Supervisor: Prof. Dr. P. A. Moerman.
+    </p>
+
+    <p>
+        This page forms part of an independent
+        research project. The conceptual extensions
+        are preliminary and subject to further
+        literature research and empirical validation.
+    </p>
+
+</section>
+
+<p>
+    <a href="index.html">Return to Research Homepage</a>
+</p>
+
+</main>
+
+<footer>
+    © 2026 Tarık Günay · Independent Academic Research
+</footer>
+
+</body>
+</html>
